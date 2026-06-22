@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Orders</title>
+</head>
+<body>
+
+<h1>My Orders</h1>
+
+<table border="1" align="center" cellpadding="10">
+
+    <tr>
+        <th>Order ID</th>
+        <th>Amount</th>
+    </tr>
+
+    {% for order in orders %}
+    <tr>
+        <td>{{ order[0] }}</td>
+        <td>₹{{ order[2] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">
+    <button>Back to Home</button>
+</a>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Cart</title>
+</head>
+<body>
+    <h1>My Cart</h1>
+
+<ul>
+    {% for product, price in cart_items %}
+        <li>
+            {{ product }} - ₹{{ price }}
+
+            <a href="/remove/{{ product }}">
+                <button>Remove</button>
+            </a>
+
+        </li>
+    {% endfor %}
+</ul>
+<h3>Total: ₹{{ total }}</h3>
+<a href="/checkout">
+    <button>Checkout</button>
+</a>
+
+
+</body>
+</html>
